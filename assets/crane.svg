@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 500 970" preserveAspectRatio="none" fill="none">
+<defs>
+ <linearGradient id="steel"><stop stop-color="#70301a"/><stop offset=".19" stop-color="#e35d20"/><stop offset=".36" stop-color="#ff9751"/><stop offset=".55" stop-color="#f57228"/><stop offset=".85" stop-color="#ad3e16"/><stop offset="1" stop-color="#592417"/></linearGradient>
+ <linearGradient id="span" x1="0" x2="0" y2="1"><stop stop-color="#ff934c"/><stop offset=".5" stop-color="#d55217"/><stop offset="1" stop-color="#641e0c"/></linearGradient>
+ <linearGradient id="glass" x2=".3" y2="1"><stop stop-color="#304356"/><stop offset=".35" stop-color="#111820"/><stop offset="1" stop-color="#050608"/></linearGradient>
+ <g id="bay">
+   <path stroke="#823e28" stroke-width="1.35" d="M68 0l34 43V0L68 43ZM68 0l-5 43M102 43l5-43M107 43l-5-43M68 43L63 0"/>
+   <path stroke="#af4c22" stroke-width="2.3" d="M64 0l42 43M106 0L64 43M64 1h42"/>
+   <path stroke="#ed7e41" stroke-width=".9" d="M64 0l42 43M106 0L64 43"/>
+   <path fill="url(#span)" d="M62 39h46v4H62zM66 2h38v2H66z"/>
+   <path stroke="#44221a" d="M62 43h46M62 40h46"/>
+   <g fill="url(#steel)"><path d="M61 0h5v44h-5z"/><path d="M104 0h5v44h-5z"/><path d="M68 0h2v44h-2z"/><path d="M100 0h2v44h-2z"/></g>
+   <path stroke="#e06627" stroke-width=".5" d="M78 0v43m8-43v43M78 5h8m-8 5h8m-8 5h8m-8 5h8m-8 5h8m-8 5h8m-8 5h8m-8 5h8"/>
+ </g>
+ <g id="section">
+   <use xlink:href="#bay"/><use y="43" xlink:href="#bay"/><use y="86" xlink:href="#bay"/><use y="129" xlink:href="#bay"/>
+   <path fill="#281e17" d="M55 167h60l-5 5H60z"/>
+   <path stroke="#89361b" stroke-width="1" d="M56 167v-17h58v17M56 158h58m-44-8v17m29-17v17"/>
+   <path fill="url(#steel)" d="M54 167h62v2H54z"/>
+   <rect x="60" y="166" width="7" height="6" rx="1" fill="#5a2516"/><rect x="103" y="166" width="7" height="6" rx="1" fill="#5a2516"/>
+ </g>
+ <g id="truss">
+   <path stroke="#8e3718" stroke-width="1.2" d="M0 0l16 18L31 0M0 33L16 18l15 15M0 0l15 33L31 0"/>
+   <path stroke="#ee6721" stroke-width="2.5" d="M0 0l13 33L31 0M0 0l5 33M0 0l-14 18"/>
+   <path stroke="#963311" d="M0 1l13 33L31 1M0 1l5 33"/>
+   <path fill="url(#span)" d="M0 0h32v4H0zM0 30h32v5H0zM0 17h32v2H0z"/>
+ </g>
+ <g id="arm"><use xlink:href="#truss"/><use xlink:href="#truss" x="31"/><use xlink:href="#truss" x="62"/><use xlink:href="#truss" x="93"/></g>
+</defs>
+<use y="55" xlink:href="#section"/><use y="227" xlink:href="#section"/><use y="399" xlink:href="#section"/><use y="571" xlink:href="#section"/><use y="743" xlink:href="#section"/><use y="915" xlink:href="#section"/>
+<path stroke="#252226" stroke-width="1.7" d="M39 139L89-36 251 18M84-37L305-28"/>
+<g transform="translate(73 120) rotate(-31)">
+ <use xlink:href="#arm"/><use xlink:href="#arm" x="124"/><use xlink:href="#arm" x="248"/><use xlink:href="#arm" x="372"/>
+ <path stroke="#60230d" stroke-width="2.4" d="M-4 34H495"/>
+</g>
+<path stroke="url(#steel)" stroke-width="5.5" d="M64 143L80-23H90l17 82M75 124L85-18"/>
+<path stroke="#a6441e" stroke-width="2.1" d="M69 72l30-30H73l21-27H77L91-12M73 42l25 30M74 13l22 29M77-7l17 22"/>
+<path fill="#321b11" d="M52 142h62v16l-12 5H60z"/>
+<path fill="url(#span)" d="M37 134h79v18H37zM46 153h65v4H46z"/>
+<path fill="#121821" d="M26 108l6-5 33 2-2 44-36 4z"/>
+<path fill="url(#glass)" stroke="#080f16" stroke-width="2" d="M29 110l31 2-2 30-29 5z"/>
+<path stroke="#516574" stroke-width=".8" d="M26 108l36 2M29 130l30 1m-26-21v37"/>
+<path stroke="#a84d23" stroke-width="2" d="M29 152v38h32M28 155l35-7v9z"/>
+<path d="M30 154l31-3" stroke="#ed6a28" stroke-width="2"/>
+</svg>
